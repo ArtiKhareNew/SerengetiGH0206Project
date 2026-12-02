@@ -3,9 +3,9 @@ info:
   model: int-scaffold
 packages:
 - name: SerengetiGH0206Project
-  gitServerName: narayana_shared
+  gitServerName: srcGithubCtrl_Arti_Shared_bearer
   gitUrl: https://github.com/ArtiKhareNew
-  gitUsername: Narayanasamy-Ramaiah-IBM01
+  gitUsername: ArtiKhareNew
   gitBranch: main
 - name: GithubPackageDebuglog
   gitServerName: srcGithubCtrl_Arti_Shared_bearer
